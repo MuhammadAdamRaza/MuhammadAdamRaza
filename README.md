@@ -13,7 +13,7 @@ I am a professional **Full Stack Developer** specializing in building highly sca
 - Designing responsive, interactive, and heavy-duty frontend UI/UX interfaces using **Vue.js**.
 - Managing continuous integration and handling clean feature rollouts for production environments.
 
- **Associate Software Engineer** @ **SoftOrbix** *(Mar 2026 - Nov 2026)*
+ **Associate Software Engineer** @ **SoftOrbix** *(Mar 2026 - Oct 2026)*
 - Built web apps using **React/Vue** for frontends and **Python (Flask/Django)** for backend architecture.
 - Designed secure RESTful APIs and database features using **MySQL, PostgreSQL, and MongoDB**.
 - Designed and implemented high-efficiency automation workflows and integrations utilizing **n8n**.
